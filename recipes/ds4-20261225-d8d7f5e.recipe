@@ -1,0 +1,14 @@
+# ds4 / DwarfStar build recipe.
+#
+# Upstream publishes neither tags nor releases, so the version axis is the
+# commit date plus a short SHA and DS4_REF pins the full 40-hex commit.
+
+DS4_REPO=https://github.com/antirez/ds4.git
+DS4_REF=d8d7f5e12b2577042f584db5a46c390a43c2b366
+DS4_VERSION=20261225-d8d7f5e
+
+CUDA_VERSION=13.1.2
+UBUNTU_VERSION=24.04
+BUILD_JOBS=4
+
+IMAGE_REPO=ghcr.io/spark-arena/dgx-ds4
